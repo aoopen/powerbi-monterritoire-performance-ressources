@@ -1,6 +1,6 @@
 # 📊 MonTerritoire — Tableau de bord de la performance et des ressources
 
-![Aperçu du tableau de bord MonTerritoire](images/01-vue-nationale.png)
+![Aperçu du tableau de bord MonTerritoire](Images/01-vue-nationale.png)
 
 ## 🎯 Contexte et objectifs du projet
 **MonTerritoire** est un rapport décisionnel conçu sous **Power BI** permettant de piloter l'activité opérationnelle, l'atteinte des objectifs, la charge de travail et les indicateurs RH à travers différentes régions et équipes (Instruction, Accueil, Contrôle).
